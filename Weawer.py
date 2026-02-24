@@ -5,7 +5,7 @@ import json
 from datetime import datetime
 import os
 
-API_KEY = "BQGPUW9HYTACK9GUGMCWBNFE5"  
+API_KEY = "BQGPUW9HYTACK9GUGMCWBNFE5"
 
 
 def retry(func):
